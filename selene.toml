@@ -1,0 +1,10 @@
+# Tell Selene to recognize Neovim's global `vim` API
+std = "neovim"
+
+[rules]
+# Allow lazy.nvim's mixed table specs: { "author/plugin", opts = {} }
+mixed_table = "allow"
+
+# Silence warnings on global assignments like vim.g.mapleader = " "
+unused_variable = "allow"
+
