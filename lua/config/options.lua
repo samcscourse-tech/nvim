@@ -1,4 +1,4 @@
--- Set Leader key
+--Set Leader key
 vim.g.mapleader = " "
 
 -- Set Local Leader key

@@ -31,6 +31,8 @@ map("n", "<leader>W", function()
 	end)
 end, { desc = "Format file" })
 
+map("i", "<C-z>", "<Esc>ui", { desc = "Undo" })
+
 -- Window navigation
 map("n", "<C-h>", "<C-w>h", {
 	desc = "Move to left window",
@@ -129,3 +131,10 @@ map("n", "<leader>dp", function()
 		end,
 	})
 end, { desc = "Previous diagnostic & open popup" })
+
+--Run Code
+map("n", "<C-r>", "<cmd>w<cr><cmd>RunFile<cr>", { desc = "Code the current openfile" })
+map("i", "<C-r>", "<cmd>w<cr><cmd>RunFile<cr>", { desc = "Code the current openfile" })
+
+--wrap in parenthesses
+map("v", "(", 'c(<C-r>")<Esc>', { desc = "Wrap selection in parentheses" })
